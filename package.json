@@ -1,0 +1,38 @@
+{
+  "name": "event-ticket-system",
+  "version": "1.0.0",
+  "description": "RESTful API for Event Management System with high-flexibility data and high-integrity transactions",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --forceExit --detectOpenHandles"
+  },
+  "keywords": [
+    "event",
+    "ticket",
+    "api",
+    "rest"
+  ],
+  "author": "Qikberry",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "express-validator": "^7.0.0",
+    "helmet": "^7.0.0",
+    "joi": "^17.9.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.0",
+    "mysql2": "^3.6.0",
+    "sequelize": "^6.37.0",
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  }
+}
